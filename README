@@ -1,0 +1,10 @@
+# obsidian-search
+
+A fuzzy search over the contents of all markdown files in an Obsidian vault, opening the relevant file.
+
+```bash
+$ obsidian-search "initial search query"
+$ os initial search query
+
+$ os --vault-name NAME --vault-path PATH query
+```
